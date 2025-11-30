@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  background-color: #f8f5f0; /* Royal Cream */
+  color: #7b1f24; /* Royal Red */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app-container {
+  background-color: #fff8f3; /* Slightly creamier */
+  padding: 32px 28px 28px 28px;
+  border-radius: 18px;
+  box-shadow: 0 6px 24px rgba(123, 31, 36, 0.10);
+  max-width: 420px;
+  width: 95%;
+  text-align: center;
+  border: 2px solid #7b1f24;
+}
+
+h1 {
+  color: #7b1f24;
+  margin-bottom: 24px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  text-shadow: 0 2px 0 #f8e9d2;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+input {
+  padding: 12px 10px;
+  border-radius: 6px;
+  border: 1.5px solid #7b1f24;
+  font-size: 1rem;
+  background: #f8f5f0;
+  color: #7b1f24;
+  outline: none;
+  transition: border 0.2s;
+}
+input:focus {
+  border: 1.5px solid #b02a37;
+}
+
+button {
+  padding: 12px;
+  background-color: #7b1f24;
+  color: #fff8f3;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(123, 31, 36, 0.08);
+  transition: background 0.2s, color 0.2s;
+}
+button:hover {
+  background-color: #b02a37;
+  color: #fff;
+}
+
+#bookmark-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 8px;
+}
+
+.bookmark-visit-info {
+  font-size: 0.92rem;
+  color: #b02a37;
+  margin-top: 4px;
+  word-break: break-word;
+}
+
+#bookmark-list li {
+  background-color: #f8e9d2;
+  padding: 18px 20px;
+  border: 2px solid #7b1f24;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 4px 16px rgba(123, 31, 36, 0.10);
+  position: relative;
+  transition: box-shadow 0.2s, border 0.2s;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+#bookmark-list li:hover {
+  box-shadow: 0 8px 24px rgba(123, 31, 36, 0.18);
+  border-color: #b02a37;
+}
+
+.bookmark-favicon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #fff8f3;
+  border: 1.5px solid #b02a37;
+  object-fit: contain;
+  box-shadow: 0 1px 4px rgba(123, 31, 36, 0.08);
+  flex-shrink: 0;
+}
+
+.bookmark-info {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.bookmark-title {
+  color: #7b1f24;
+  font-weight: 700;
+  font-size: 1.08rem;
+  margin-bottom: 2px;
+  word-break: break-word;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 260px;
+}
+
+.bookmark-url {
+  color: #b02a37;
+  font-size: 0.97rem;
+  text-decoration: none;
+  word-break: break-all;
+  margin-bottom: 2px;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}
+.bookmark-url:hover {
+  text-decoration: underline;
+}
+
+.bookmark-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+.bookmark-action-btn {
+  background: none;
+  border: none;
+  color: #7b1f24;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bookmark-action-btn:hover {
+  background: #f8f5f0;
+  color: #b02a37;
+}
+
+#bookmark-list a {
+  color: #7b1f24;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+#bookmark-list a:hover {
+  color: #b02a37;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+  .app-container {
+    max-width: 98vw;
+    padding: 12px 2vw;
+  }
+  #bookmark-list li {
+    max-width: 98vw;
+    padding: 10px 2vw;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .bookmark-title, .bookmark-url {
+    max-width: 90vw;
+  }
+  .bookmark-actions {
+    margin-left: 0;
+  }
+}
